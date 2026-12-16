@@ -1,33 +1,18 @@
-# Hi there!! 
-<br> I'm a software engineering student at IUE.<br>
+# Ceylin Karabulut
 
-## My Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/ceylink7790) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ceylinkarabulut) 
+Software engineering student at İzmir University of Economics (IUE). Interested in embedded systems, telemetry and the automotive industry.
 
+## Socials
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ceylinkarabulut) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/ceylink7790)
 
-## Languages and Tools:
-###
+## Languages and Tools
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,java,postgres,c" height="60" alt="Python, Java, PostgreSQL, C" />
+</p>
 
-<div data-importer="techs" align="center">
-  <img src="https://skillicons.dev/icons?i=py" height="60" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="60" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="60" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="60" alt="c logo"  />
-  <img width="12" />
-
-###
-    
-  ###
-  
-  </tr>
-</table>
-<picture data-importer="pacman">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/idilkizilcelik/idilkizilcelik/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/idilkizilcelik/idilkizilcelik/pacman-output/pacman-contribution-graph.svg?game=pacman">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/idilkizilcelik/idilkizilcelik/pacman-output/pacman-contribution-graph.svg?game=pacman">
+## Contributions
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ceylinkarabulut/ceylinkarabulut/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ceylinkarabulut/ceylinkarabulut/output/github-contribution-grid-snake.svg">
+  <img alt="Ceylin Karabulut contribution graph" src="https://raw.githubusercontent.com/ceylinkarabulut/ceylinkarabulut/output/github-contribution-grid-snake.svg">
 </picture>
-
-###
