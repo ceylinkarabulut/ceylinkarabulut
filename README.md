@@ -14,7 +14,7 @@ Software engineering student at İzmir University of Economics (IUE) in İzmir, 
 | [AsciiArtGenerator](https://github.com/ceylinkarabulut/AsciiArtGenerator) | Turns an image into ASCII art in the terminal, with optional true-color output (Java) |
 
 ## Socials
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ceylinkarabulut) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/ceylink7790)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ceylin-karabulut-381039385) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/ceylink7790)
 
 ## Languages and Tools
 <p align="center">
