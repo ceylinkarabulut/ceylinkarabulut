@@ -18,7 +18,7 @@ Software engineering student at İzmir University of Economics (IUE) in İzmir, 
 
 ## Languages and Tools
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,java,kotlin,c,arduino,postgres" height="60" alt="Python, Java, Kotlin, C, Arduino, PostgreSQL" />
+  <img src="https://skillicons.dev/icons?i=py,java,kotlin,c,cpp,arduino,postgres" height="60" alt="Python, Java, Kotlin, C, C++, Arduino, PostgreSQL" />
 </p>
 
 ## Contributions
